@@ -1,0 +1,18 @@
+
+> ontology-explorer@1.0.0 dev
+> next dev
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 484ms
+
+○ Compiling / ...
+ GET / 200 in 4.9s (next.js: 4.5s, application-code: 396ms)
+ GET / 200 in 73ms (next.js: 6ms, application-code: 67ms)
+ GET / 200 in 51ms (next.js: 4ms, application-code: 47ms)
+ GET / 200 in 54ms (next.js: 3ms, application-code: 51ms)
+ GET / 200 in 51ms (next.js: 4ms, application-code: 48ms)
+ GET / 200 in 53ms (next.js: 3ms, application-code: 49ms)
+ GET / 200 in 50ms (next.js: 3ms, application-code: 46ms)
+ GET / 200 in 54ms (next.js: 4ms, application-code: 50ms)
